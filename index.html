@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>MOS Burgers Dashboard</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+<link rel="stylesheet"
+href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo-area">
+
+        <img src="assets/images/logo.png"
+        class="logo">
+
+        <h2>
+            MOS BURGERS
+        </h2>
+
+        <p>
+            Management System
+        </p>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+
+            <i class="fa-solid fa-house"></i>
+
+            Dashboard
+
+        </li>
+
+        <li onclick="goTo('pages/store.html')">
+
+            <i class="fa-solid fa-store"></i>
+
+            Store Management
+
+        </li>
+
+        <li onclick="goTo('pages/orders.html')">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            Order Management
+
+        </li>
+
+        <li onclick="goTo('pages/customers.html')">
+
+            <i class="fa-solid fa-users"></i>
+
+            Customer Management
+
+        </li>
+
+        <li onclick="goTo('pages/reports.html')">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            Reports
+
+        </li>
+
+        <li onclick="logout()"
+        class="logout">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main-content">
+
+    <!-- TOP BAR -->
+
+    <div class="top-bar">
+
+        <h1 id="welcomeText">
+                 Welcome Back 👋
+        </h1>
+
+        <div class="top-info">
+
+            <span id="date"></span>
+
+            <span id="clock"></span>
+
+        </div>
+
+    </div>
+
+    <!-- STATS -->
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-coins"></i>
+
+            <div>
+
+                <h2 id="salesToday">
+                    Rs.0
+                </h2>
+
+                <p>Total Sales</p>
+
+            </div>
+
+        </div>
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <div>
+
+                <h2 id="ordersToday">
+                    0
+                </h2>
+
+                <p>Total Orders</p>
+
+            </div>
+
+        </div>
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-users"></i>
+
+            <div>
+
+                <h2 id="customerCount">
+                    0
+                </h2>
+
+                <p>Total Customers</p>
+
+            </div>
+
+        </div>
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-box"></i>
+
+            <div>
+
+                <h2 id="itemCount">
+                    0
+                </h2>
+
+                <p>Total Items</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- QUICK ACTIONS -->
+
+    <div class="section">
+
+        <h2>
+            Quick Actions
+        </h2>
+
+        <div class="actions-grid">
+
+            <div class="action-card"
+            onclick="goTo('pages/store.html')">
+
+                <i class="fa-solid fa-plus"></i>
+
+                <p>Add Item</p>
+
+            </div>
+
+            <div class="action-card"
+            onclick="goTo('pages/orders.html')">
+
+                <i class="fa-solid fa-cart-plus"></i>
+
+                <p>New Order</p>
+
+            </div>
+
+            <div class="action-card"
+            onclick="goTo('pages/customers.html')">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                <p>Add Customer</p>
+
+            </div>
+
+            <div class="action-card"
+            onclick="goTo('pages/reports.html')">
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                <p>Reports</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- TABLES -->
+
+    <div class="bottom-grid">
+
+        <!-- LOW STOCK -->
+
+        <div class="table-card">
+
+            <h2>
+                Low Stock Alerts
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Item</th>
+
+                        <th>Qty</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="lowStockTable"></tbody>
+
+            </table>
+
+        </div>
+
+        <!-- RECENT ORDERS -->
+
+        <div class="table-card">
+
+            <h2>
+                Recent Orders
+            </h2>
+
+            <table>
+
+               <thead>
+
+                    <tr>
+
+                        <th>Customer ID</th>
+
+                        <th>Customer Name</th>
+
+                        <th>Order Total</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="recentOrdersTable"></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

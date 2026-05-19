@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Management</title>
+
+    <link rel="stylesheet"
+    href="../css/style.css">
+
+    <link rel="stylesheet"
+    href="../css/customers.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="left">
+
+        <img src="../assets/images/logo.png"
+        class="logo">
+
+    </div>
+
+    <div class="center">
+
+        <h1 class="title">
+            Customer Management
+        </h1>
+
+    </div>
+
+    <div class="right"></div>
+
+</header>
+
+<div class="container">
+
+    <!-- CUSTOMER FORM -->
+
+    <div class="card">
+
+        <input type="text"
+        id="customerName"
+        placeholder="Customer Name">
+
+        <input type="text"
+        id="customerPhone"
+        placeholder="Phone Number">
+
+        <button onclick="addCustomer()">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Add Customer
+
+        </button>
+
+    </div>
+
+    <!-- CUSTOMER TABLE -->
+
+    <table class="table">
+
+        <thead>
+
+            <tr>
+
+                <th>Customer ID</th>
+
+                <th>Name</th>
+
+                <th>Phone</th>
+
+                <th>Action</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="customerTable"></tbody>
+
+    </table>
+
+</div>
+
+<script src="../js/storage.js"></script>
+<script src="../js/customers.js"></script>
+
+</body>
+
+</html>

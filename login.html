@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/login.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <!-- LOGIN CARD -->
+
+    <div class="login-card">
+
+        <img src="assets/images/logo.png"
+        class="login-logo">
+
+        <h1>MOS Burgers</h1>
+
+        <h2>Login</h2>
+
+        <input type="text"
+        id="loginUsername"
+        placeholder="Username">
+
+        <input type="password"
+        id="loginPassword"
+        placeholder="Password">
+
+        <button onclick="login()">
+
+            <i class="fa-solid fa-right-to-bracket"></i>
+
+            Login
+
+        </button>
+
+        <p class="switch-text">
+
+            Don't have an account?
+
+        </p>
+
+        <button class="secondary-btn"
+        onclick="showSignup()">
+
+            Create Account
+
+        </button>
+
+    </div>
+
+    <!-- SIGNUP CARD -->
+
+    <div class="login-card hidden"
+    id="signupCard">
+
+        <img src="assets/images/logo.png"
+        class="login-logo">
+
+        <h1>MOS Burgers</h1>
+
+        <h2>Sign Up</h2>
+
+        <input type="text"
+        id="signupUsername"
+        placeholder="Create Username">
+
+        <input type="password"
+        id="signupPassword"
+        placeholder="Create Password">
+
+        <button onclick="signup()">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Sign Up
+
+        </button>
+
+        <p class="switch-text">
+
+            Already have an account?
+
+        </p>
+
+        <button class="secondary-btn"
+        onclick="hideSignup()">
+
+            Back To Login
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/login.js"></script>
+
+</body>
+</html>

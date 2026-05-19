@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Store Management</title>
+
+    <link rel="stylesheet"
+    href="../css/style.css">
+
+    <link rel="stylesheet"
+    href="../css/responsive.css">
+
+    <link rel="stylesheet" href="../css/store.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="left">
+
+        <img src="../assets/images/logo.png"
+        class="logo">
+
+    </div>
+
+    <div class="center">
+
+        <h1 class="title">
+            Store Management
+        </h1>
+
+    </div>
+
+    <div class="right"></div>
+
+</header>
+
+<div class="container">
+
+    <div class="card form-card">
+
+        <input type="text"
+        id="code"
+        placeholder="Item Code">
+
+        <input type="text"
+        id="name"
+        placeholder="Item Name">
+
+        <select id="category">
+
+            <option value="">
+                Select Category
+            </option>
+
+            <option value="Burgers">
+                Burgers
+            </option>
+
+            <option value="Submarines">
+                Submarines
+            </option>
+
+            <option value="Fries">
+                Fries
+            </option>
+
+            <option value="Pasta">
+                Pasta
+            </option>
+
+            <option value="Chicken">
+                Chicken
+            </option>
+
+            <option value="Beverages">
+                Beverages
+            </option>
+
+        </select>
+
+        <input type="number"
+        id="price"
+        placeholder="Price">
+
+        <input type="number"
+        id="quantity"
+        placeholder="Quantity">
+
+        <!-- DISCOUNT -->
+
+        <input type="number"
+        id="discount"
+        placeholder="Discount %">
+
+        <!-- EXPIRY DATE -->
+
+        <input type="date"
+        id="expiry">
+
+        <button onclick="addItem()">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add Item
+
+        </button>
+
+    </div>
+
+    <table class="table">
+
+       <thead>
+
+            <tr>
+
+                <th>Code</th>
+
+                <th>Name</th>
+
+                <th>Category</th>
+
+                <th>Price</th>
+
+                <th>Quantity</th>
+
+                <th>Discount</th>
+
+                <th>Expiry</th>
+
+                <th>Action</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="itemTable"></tbody>
+
+    </table>
+
+</div>
+
+<script src="../js/storage.js"></script>
+<script src="../js/menu-data.js"></script>
+<script src="../js/store.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+@media(max-width:768px){
+
+    .dashboard{
+        grid-template-columns:1fr;
+    }
+
+    .flex{
+        flex-direction:column;
+    }
+
+    .table{
+        font-size:12px;
+    }
+
+}

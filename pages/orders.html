@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Order Management</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+    href="../css/style.css">
+
+    <link rel="stylesheet"
+    href="../css/responsive.css">
+
+    <link rel="stylesheet"
+    href="../css/orders.css">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- JSPDF -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="left">
+
+            <img src="../assets/images/logo.png"
+            alt="Logo"
+            class="logo">
+
+        </div>
+
+        <div class="center">
+
+            <h1 class="title">
+                Order Management
+            </h1>
+
+        </div>
+
+        <div class="right"></div>
+
+    </header>
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="container">
+
+        <!-- CUSTOMER SEARCH -->
+
+        <div class="card">
+
+            <input type="text"
+            id="customerSearch"
+            placeholder="Search Customer By Name"
+            onkeyup="searchCustomers()">
+
+            <select id="customerSelect"
+            onchange="selectCustomer()">
+
+                <option value="">
+                    Select Customer
+                </option>
+
+            </select>
+
+            <input type="text"
+            id="selectedCustomerPhone"
+            placeholder="Customer Phone"
+            readonly>
+
+            <input type="text"
+            id="selectedCustomerId"
+            placeholder="Customer ID"
+            readonly>
+
+        </div>
+
+        <!-- ORDER CARD -->
+
+        <div class="card">
+
+            <select id="itemSelect"
+            onchange="loadSelectedItemDetails()"></select>
+
+            <input type="text"
+            id="availableStock"
+            placeholder="Available Stock"
+            readonly>
+
+            <input type="number"
+            id="discount"
+            placeholder="Discount %"
+            readonly>
+
+            <input type="number"
+            id="orderQuantity"
+            placeholder="Quantity">
+
+            <button onclick="addToCart()">
+
+                <i class="fa-solid fa-cart-plus"></i>
+
+                Add To Cart
+
+            </button>
+
+        </div>
+
+        <!-- TABLE -->
+
+        <table class="table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Item</th>
+
+                    <th>Qty</th>
+
+                    <th>Price</th>
+
+                    <th>Total</th>
+
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="cartTable"></tbody>
+
+        </table>
+
+        <!-- TOTAL -->
+
+        <h2 id="total">
+
+            Total: Rs.0
+
+        </h2>
+
+        <!-- BUTTONS -->
+
+        <div class="button-group">
+
+            <button onclick="checkout()">
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                Checkout
+
+            </button>
+
+            <button onclick="generatePDF()">
+
+                <i class="fa-solid fa-file-pdf"></i>
+
+                Generate Receipt PDF
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+
+    <script src="../js/menu-data.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/orders.js"></script>
+    <script src="../js/app.js"></script>
+
+</body>
+
+</html>

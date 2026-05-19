@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Reports</title>
+
+    <link rel="stylesheet"
+    href="../css/style.css">
+
+    <link rel="stylesheet"
+    href="../css/reports.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="left">
+
+        <img src="../assets/images/logo.png"
+        class="logo">
+
+    </div>
+
+    <div class="center">
+
+        <h1 class="title">
+            Reports Dashboard
+        </h1>
+
+    </div>
+
+    <div></div>
+
+</header>
+
+<div class="container">
+
+    <!-- REPORT BUTTONS -->
+
+    <div class="card report-buttons">
+
+        <button onclick="loadMonthlyReport()">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            Monthly Sales Report
+
+        </button>
+
+        <button onclick="loadAnnualReport()">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            Annual Sales Report
+
+        </button>
+
+        <button onclick="loadTopCustomers()">
+
+            <i class="fa-solid fa-users"></i>
+
+            Highest Ordering Customers
+
+        </button>
+
+    </div>
+
+    <!-- CHART -->
+
+    <div class="card">
+
+        <canvas id="salesChart"></canvas>
+
+    </div>
+
+    <!-- REPORT TABLE -->
+
+    <div class="card">
+
+        <table class="table">
+
+            <thead id="reportHead"></thead>
+
+            <tbody id="reportBody"></tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="../js/storage.js"></script>
+<script src="../js/reports.js"></script>
+
+</body>
+</html>
